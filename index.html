@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amethyst Luxe Spa</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Amethyst Luxe Spa</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#booking">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Relax. Renew. Radiate.</h1>
+
+            <p>
+                Experience luxury wellness treatments designed
+                to restore your beauty and inner calm.
+            </p>
+
+            <a href="#booking" class="btn">
+                Book Appointment
+            </a>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>Facial Treatment</h3>
+                <p>
+                    Deep cleansing, hydration and skin rejuvenation.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Manicure & Pedicure</h3>
+                <p>
+                    Professional nail care and luxury relaxation.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Luxury Spa Package</h3>
+                <p>
+                    Complete wellness experience for ultimate comfort.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p class="about-text">
+            At Amethyst Luxe Spa, we blend elegance, wellness,
+            and personalized care to create a luxurious escape
+            from everyday stress.
+        </p>
+
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section>
+
+        <h2>Why Choose Us</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>✨ Premium Care</h3>
+                <p>
+                    Tailored treatments designed around your needs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🌿 Natural Products</h3>
+                <p>
+                    Only high-quality products for your wellness.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💆 Expert Therapists</h3>
+                <p>
+                    Experienced professionals dedicated to your comfort.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section>
+
+        <h2>Client Experiences</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+                <p>
+                    "Absolutely amazing service. I left feeling refreshed."
+                </p>
+                <h4>— Sarah M.</h4>
+            </div>
+
+            <div class="card">
+                <p>
+                    "Beautiful atmosphere and exceptional staff."
+                </p>
+                <h4>— Emma L.</h4>
+            </div>
+
+            <div class="card">
+                <p>
+                    "The best spa experience I've ever had."
+                </p>
+                <h4>— Olivia R.</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-card">
+
+            <p>📍 Coimbatore, Tamil Nadu</p>
+
+            <p>📞 +91 98765 43210</p>
+
+            <p>📧 amethystluxe@gmail.com</p>
+
+            <p>🕒 Monday - Saturday: 9 AM - 8 PM</p>
+
+        </div>
+
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="booking">
+
+        <h2>Reserve Appointment</h2>
+
+        <form id="bookingForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <select id="service" required>
+                <option value="">Select Service</option>
+                <option>Facial Treatment</option>
+                <option>Manicure & Pedicure</option>
+                <option>Luxury Spa Package</option>
+            </select>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+            <input
+                type="time"
+                id="time"
+                required
+            >
+
+            <textarea
+                id="request"
+                rows="5"
+                placeholder="Special Requests"
+            ></textarea>
+
+            <button type="submit">
+                Reserve Appointment
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- POPUP -->
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <h2>Booking Successful!</h2>
+
+            <p>
+                Thank you for choosing Amethyst Luxe Spa.
+            </p>
+
+            <button onclick="closePopup()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Amethyst Luxe Spa</h3>
+
+        <p>
+            Luxury Wellness • Beauty • Relaxation
+        </p>
+
+        <p>
+            © 2026 Amethyst Luxe Spa
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
